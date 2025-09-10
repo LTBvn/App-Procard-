@@ -1,26 +1,22 @@
 📇 Profile Card App
 
-A React Native (Expo) application that displays a personal profile card.
-The app shows user information such as avatar, name, title, email, phone, location, and bio.
-It also supports editing profile information directly in the UI.
+A React Native (Expo) mobile app that showcases a personal profile card.
+Includes edit mode to update user details such as name, title, email, phone, location, and bio.
 
-🚀 Features
+✨ Features
 
-Display personal profile with avatar, name, and title.
+✅ View profile card with avatar, name, title, and bio
+✅ Display contact details: email, phone, location
+✅ Edit mode with input fields
+✅ Save or Cancel profile changes
+✅ Modern UI with Ionicons icons & purple header
 
-Contact information: email, phone, and location.
+📱 Screenshots
+Profile View	Edit Mode
 
-Bio/Introduction section.
+	
 
-Edit mode:
-
-Update profile details in real-time.
-
-Save button to confirm changes.
-
-Cancel button to discard changes.
-
-Clean UI with rounded avatar, purple header, and Ionicons icons.
+(Replace with your real screenshots)
 
 📂 Project Structure
 ProfileCardApp/
@@ -30,44 +26,48 @@ ProfileCardApp/
 │── package.json
 │── README.md
 
-📦 Installation & Run
+🚀 Getting Started
 
-Clone the repo:
+Clone the repo
 
 git clone https://github.com/<your-username>/ProfileCardApp.git
 cd ProfileCardApp
 
 
-Install dependencies:
+Install dependencies
 
 npm install
 
 
-Run the app with Expo:
+Start the app
 
 npm start
 
 
-Scan the QR code with Expo Go on your phone to preview the app.
+Run on device
 
-🖼 UI Demo
+Scan the QR code with Expo Go app
 
-Default mode (View): Displays profile information.
+Or press a to run on Android emulator / i for iOS simulator
 
-Edit mode: Switch to form input fields for updating details.
+🛠 Built With
 
-🛠 Technologies Used
+⚛️ React Native
 
-React Native
+📦 Expo
 
-Expo
-
-Ionicons
+🎨 Ionicons
 
 👤 Author
 
 Lê Tuấn Anh
+
 📧 Email: letuananh662003@gmail.com
 
 📍 Ho Chi Minh City, Vietnam
-🔗 Facebook: https://www.facebook.com/tuan.anh.511881/
+
+🔗 Facebook
+
+📄 License
+
+This project is licensed under the MIT License – feel free to use and modify.
